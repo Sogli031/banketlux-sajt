@@ -1,0 +1,9 @@
+# Originalne neobrađene slike iz korena foldera (kopirane su u assets/img/)
+/IMG-*.jpg
+/IMG-*.jpeg
+/IMG-*.png
+
+# Sistemski fajlovi
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Rashladna vitrina — mala">
+  <defs>
+    <linearGradient id="bgMala" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172A23"/>
+      <stop offset="100%" stop-color="#223B31"/>
+    </linearGradient>
+    <linearGradient id="glassMala" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F2EE" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#C89B54" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B88A44"/>
+      <stop offset="100%" stop-color="#D7B273"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bgMala)"/>
+  <circle cx="660" cy="110" r="180" fill="#C89B54" opacity="0.07"/>
+  <circle cx="140" cy="460" r="160" fill="#FFFFFF" opacity="0.04"/>
+  <!-- Subtle floor shadow -->
+  <ellipse cx="400" cy="462" rx="145" ry="18" fill="#0B1612" opacity="0.55"/>
+  <!-- Compact beverage display cooler body -->
+  <g transform="translate(290, 96)">
+    <rect x="0" y="0" width="220" height="356" rx="14" fill="#F4EFE6" stroke="#C89B54" stroke-width="2.5"/>
+    <!-- Top lightbox header -->
+    <rect x="14" y="14" width="192" height="36" rx="6" fill="#182C25"/>
+    <text x="110" y="37" text-anchor="middle" fill="#D7B273" font-family="Georgia, serif" font-size="13" letter-spacing="2.5">BANKETLUX</text>
+    <!-- Glass door frame -->
+    <rect x="14" y="60" width="192" height="236" rx="8" fill="#1B3028" stroke="#D5C8B3" stroke-width="2"/>
+    <rect x="18" y="64" width="184" height="228" rx="6" fill="url(#glassMala)"/>
+    <!-- Shelves & subtle bottle silhouettes -->
+    <line x1="24" y1="138" x2="196" y2="138" stroke="#C89B54" stroke-width="2" opacity="0.7"/>
+    <line x1="24" y1="210" x2="196" y2="210" stroke="#C89B54" stroke-width="2" opacity="0.7"/>
+    <line x1="24" y1="278" x2="196" y2="278" stroke="#C89B54" stroke-width="2" opacity="0.7"/>
+    <!-- Row 1 bottles -->
+    <g fill="#E9DFCF" opacity="0.78">
+      <rect x="44" y="92" width="18" height="44" rx="4"/>
+      <rect x="49" y="80" width="8" height="14" rx="2"/>
+      <rect x="74" y="92" width="18" height="44" rx="4"/>
+      <rect x="79" y="80" width="8" height="14" rx="2"/>
+      <rect x="104" y="92" width="18" height="44" rx="4"/>
+      <rect x="109" y="80" width="8" height="14" rx="2"/>
+      <rect x="134" y="92" width="18" height="44" rx="4"/>
+      <rect x="139" y="80" width="8" height="14" rx="2"/>
+      <rect x="164" y="92" width="18" height="44" rx="4"/>
+      <rect x="169" y="80" width="8" height="14" rx="2"/>
+    </g>
+    <!-- Row 2 cans / bottles -->
+    <g fill="#D7B273" opacity="0.7">
+      <rect x="42" y="168" width="22" height="40" rx="4"/>
+      <rect x="74" y="168" width="22" height="40" rx="4"/>
+      <rect x="106" y="168" width="22" height="40" rx="4"/>
+      <rect x="138" y="168" width="22" height="40" rx="4"/>
+      <rect x="168" y="168" width="18" height="40" rx="4"/>
+    </g>
+    <!-- Row 3 tall bottles -->
+    <g fill="#E9DFCF" opacity="0.65">
+      <rect x="46" y="226" width="20" height="50" rx="4"/>
+      <rect x="82" y="226" width="20" height="50" rx="4"/>
+      <rect x="118" y="226" width="20" height="50" rx="4"/>
+      <rect x="154" y="226" width="20" height="50" rx="4"/>
+    </g>
+    <!-- Glass diagonal shine -->
+    <polygon points="24,68 90,68 38,288 24,288" fill="#FFFFFF" opacity="0.09"/>
+    <!-- Door handle -->
+    <rect x="186" y="150" width="6" height="54" rx="3" fill="url(#goldAccent)"/>
+    <!-- Bottom vent grille -->
+    <rect x="14" y="308" width="192" height="34" rx="5" fill="#182C25"/>
+    <line x1="30" y1="319" x2="190" y2="319" stroke="#C89B54" stroke-width="1.5" opacity="0.45"/>
+    <line x1="30" y1="326" x2="190" y2="326" stroke="#C89B54" stroke-width="1.5" opacity="0.45"/>
+    <line x1="30" y1="333" x2="190" y2="333" stroke="#C89B54" stroke-width="1.5" opacity="0.45"/>
+  </g>
+  <!-- Bottom caption -->
+  <text x="400" y="510" text-anchor="middle" fill="#D7B273" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="2">RASHLADNA VITRINA · MALA</text>
+</svg>

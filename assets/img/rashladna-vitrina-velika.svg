@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Rashladna vitrina — velika">
+  <defs>
+    <linearGradient id="bgVelika" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14241E"/>
+      <stop offset="100%" stop-color="#20372E"/>
+    </linearGradient>
+    <linearGradient id="glassVelika" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F2EE" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#C89B54" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="goldAccentV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B88A44"/>
+      <stop offset="100%" stop-color="#D7B273"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bgVelika)"/>
+  <circle cx="150" cy="110" r="190" fill="#C89B54" opacity="0.07"/>
+  <circle cx="670" cy="460" r="170" fill="#FFFFFF" opacity="0.04"/>
+  <!-- Floor shadow -->
+  <ellipse cx="400" cy="468" rx="220" ry="18" fill="#0B1612" opacity="0.58"/>
+  <!-- Double-door large beverage cooler -->
+  <g transform="translate(216, 84)">
+    <rect x="0" y="0" width="368" height="370" rx="14" fill="#F4EFE6" stroke="#C89B54" stroke-width="2.5"/>
+    <!-- Header banner -->
+    <rect x="14" y="14" width="340" height="36" rx="6" fill="#182C25"/>
+    <text x="184" y="37" text-anchor="middle" fill="#D7B273" font-family="Georgia, serif" font-size="13.5" letter-spacing="3">BANKETLUX · PRO COOLING</text>
+    <!-- Left glass door -->
+    <rect x="14" y="60" width="165" height="250" rx="7" fill="#1B3028" stroke="#D5C8B3" stroke-width="2"/>
+    <rect x="18" y="64" width="157" height="242" rx="5" fill="url(#glassVelika)"/>
+    <!-- Right glass door -->
+    <rect x="189" y="60" width="165" height="250" rx="7" fill="#1B3028" stroke="#D5C8B3" stroke-width="2"/>
+    <rect x="193" y="64" width="157" height="242" rx="5" fill="url(#glassVelika)"/>
+    <!-- Shelves across both doors -->
+    <g stroke="#C89B54" stroke-width="2" opacity="0.7">
+      <line x1="24" y1="126" x2="170" y2="126"/>
+      <line x1="24" y1="186" x2="170" y2="186"/>
+      <line x1="24" y1="246" x2="170" y2="246"/>
+      <line x1="24" y1="296" x2="170" y2="296"/>
+      <line x1="198" y1="126" x2="344" y2="126"/>
+      <line x1="198" y1="186" x2="344" y2="186"/>
+      <line x1="198" y1="246" x2="344" y2="246"/>
+      <line x1="198" y1="296" x2="344" y2="296"/>
+    </g>
+    <!-- Left door beverages -->
+    <g fill="#E9DFCF" opacity="0.78">
+      <rect x="34" y="86" width="16" height="38" rx="3"/>
+      <rect x="58" y="86" width="16" height="38" rx="3"/>
+      <rect x="82" y="86" width="16" height="38" rx="3"/>
+      <rect x="106" y="86" width="16" height="38" rx="3"/>
+      <rect x="130" y="86" width="16" height="38" rx="3"/>
+      <rect x="36" y="204" width="18" height="40" rx="3"/>
+      <rect x="64" y="204" width="18" height="40" rx="3"/>
+      <rect x="92" y="204" width="18" height="40" rx="3"/>
+      <rect x="120" y="204" width="18" height="40" rx="3"/>
+    </g>
+    <g fill="#D7B273" opacity="0.68">
+      <rect x="34" y="146" width="20" height="38" rx="3"/>
+      <rect x="64" y="146" width="20" height="38" rx="3"/>
+      <rect x="94" y="146" width="20" height="38" rx="3"/>
+      <rect x="124" y="146" width="20" height="38" rx="3"/>
+      <rect x="38" y="256" width="24" height="38" rx="4"/>
+      <rect x="74" y="256" width="24" height="38" rx="4"/>
+      <rect x="110" y="256" width="24" height="38" rx="4"/>
+    </g>
+    <!-- Right door beverages -->
+    <g fill="#E9DFCF" opacity="0.78">
+      <rect x="212" y="86" width="16" height="38" rx="3"/>
+      <rect x="236" y="86" width="16" height="38" rx="3"/>
+      <rect x="260" y="86" width="16" height="38" rx="3"/>
+      <rect x="284" y="86" width="16" height="38" rx="3"/>
+      <rect x="308" y="86" width="16" height="38" rx="3"/>
+      <rect x="216" y="204" width="18" height="40" rx="3"/>
+      <rect x="244" y="204" width="18" height="40" rx="3"/>
+      <rect x="272" y="204" width="18" height="40" rx="3"/>
+      <rect x="300" y="204" width="18" height="40" rx="3"/>
+    </g>
+    <g fill="#D7B273" opacity="0.68">
+      <rect x="212" y="146" width="20" height="38" rx="3"/>
+      <rect x="242" y="146" width="20" height="38" rx="3"/>
+      <rect x="272" y="146" width="20" height="38" rx="3"/>
+      <rect x="302" y="146" width="20" height="38" rx="3"/>
+      <rect x="216" y="256" width="24" height="38" rx="4"/>
+      <rect x="252" y="256" width="24" height="38" rx="4"/>
+      <rect x="288" y="256" width="24" height="38" rx="4"/>
+    </g>
+    <!-- Glass shines -->
+    <polygon points="24,68 78,68 38,300 24,300" fill="#FFFFFF" opacity="0.08"/>
+    <polygon points="198,68 252,68 212,300 198,300" fill="#FFFFFF" opacity="0.08"/>
+    <!-- Handles -->
+    <rect x="165" y="154" width="6" height="58" rx="3" fill="url(#goldAccentV)"/>
+    <rect x="197" y="154" width="6" height="58" rx="3" fill="url(#goldAccentV)"/>
+    <!-- Bottom vent grille -->
+    <rect x="14" y="322" width="340" height="34" rx="5" fill="#182C25"/>
+    <line x1="34" y1="333" x2="334" y2="333" stroke="#C89B54" stroke-width="1.5" opacity="0.45"/>
+    <line x1="34" y1="340" x2="334" y2="340" stroke="#C89B54" stroke-width="1.5" opacity="0.45"/>
+    <line x1="34" y1="347" x2="334" y2="347" stroke="#C89B54" stroke-width="1.5" opacity="0.45"/>
+  </g>
+  <!-- Bottom caption -->
+  <text x="400" y="514" text-anchor="middle" fill="#D7B273" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="2">RASHLADNA VITRINA · VELIKA</text>
+</svg>
