@@ -40,7 +40,7 @@ Vaših 6 postojećih fotografija iz foldera već je kopirano u `assets/img/` pod
 
 - **Zamena postojećih fotografija:** samo prepišite željeni fajl u `assets/img/` istim imenom (npr. `satra-6x12.jpg`, `stolice.jpg`, `okrugli-stolovi-velika-satra.jpg`). Preporučena širina je `1200–1600 px` (JPG ili WebP, ispod `400 KB` radi brzog učitavanja).
 - **Fotografije za rashladne vitrine:** trenutno su postavljene vektorske grafike (`rashladna-vitrina-mala.svg` i `rashladna-vitrina-velika.svg`). Kada budete imali prave fotografije, ubacite ih kao `assets/img/rashladna-vitrina-mala.jpg` i `assets/img/rashladna-vitrina-velika.jpg`, pa u `index.html` promenite ekstenziju `.svg` u `.jpg`.
-- **Instagram link:** u fajlu `index.html` potražite komentar `ZAMENITE LINK` (dva mesta — u sekciji Kontakt i u Footeru) i zamenite `https://www.instagram.com/banketlux/` tačnom adresom vašeg Instagram profila.
+- **Instagram link:** podešen je na `https://www.instagram.com/banketlux_uzice/` (u sekciji Kontakt, Footeru i SEO `sameAs` podacima u `index.html`).
 
 ## 2. Kako da objavite sajt na GitHub Pages (besplatno)
 
